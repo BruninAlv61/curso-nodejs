@@ -1,0 +1,24 @@
+[
+    {
+      "id": "kjs9823hja",
+      "name": "Gonzalo",
+      "lastname": "Montiel",
+      "position": ["LD"],
+      "team": "River Plate",
+      "foot": "Right",
+      "age": 28,
+      "nationality": "Argentina",
+      "height": 1.78
+    },
+    {
+      "id": "asdfas234232",
+      "name": "Lionel",
+      "lastname": "Messi",
+      "position": ["MCO"],
+      "team": "Paris Saint-Germain",
+      "foot": "Left",
+      "age": 34,
+      "nationality": "Argentina",
+      "height": 1.70
+    }
+]
